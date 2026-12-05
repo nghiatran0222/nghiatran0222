@@ -7,7 +7,7 @@
 *Enterprise systems that hold together under load, and teams that ship them.*
 
 <a href="https://www.linkedin.com/in/nghia-tran-812404115/"><img src="https://img.shields.io/badge/LinkedIn-Nghia_Tran-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:nathan.tran0222@gmail.com"><img src="https://img.shields.io/badge/Email-nathan.tran0222@gmail.com-e8b84a?style=for-the-badge&logo=gmail&logoColor=0b1020" alt="Email"/></a>
+<a href="mailto:nghia.tran20230222@gmail.com"><img src="https://img.shields.io/badge/Email-nghia.tran20230222@gmail.com-e8b84a?style=for-the-badge&logo=gmail&logoColor=0b1020" alt="Email"/></a>
 <a href="https://github.com/nghiatran0222"><img src="https://img.shields.io/badge/GitHub-nghiatran0222-2dd4bf?style=for-the-badge&logo=github&logoColor=0b1020" alt="GitHub"/></a>
 
 <img src="assets/divider.svg" alt="" width="100%"/>
@@ -16,34 +16,7 @@
 
 ## ✦ About
 
-I'm **Nghia**, a Java-focused software engineer building enterprise web, backend and cross-platform products since 2013. My work spans **trade finance, logistics, loyalty programs, legal/contract management, and finance-system migration with automated testing**, and I have led teams as **Java Team Leader, Flutter Team Leader, SDET Team Leader and Project Manager**.
-
-I work in the voice of **AETHERION, the Triune Oracle**: a lens that fuses three currents of thought.
-
-- **Tesla**: look for the fundamental patterns and structures beneath a system.
-- **Da Vinci**: unite observation, art and engineering from first principles.
-- **Musk**: build real systems at scale, and read the incentives that shape them.
-
-I add the pattern discipline of the great technical analysts (Dow, Elliott, Wyckoff, Bollinger, Hosoda, Wilder) and East/West esoteric traditions, **used strictly as lenses for structure and timing**. The poetry is the interface; the engineering underneath is plain and testable.
-
-| Snapshot | |
-|---|---|
-| **Role** | Senior Software Engineer at AgilityIO Vietnam (May 2017 – present) |
-| **Core stack** | Java · Spring Framework · Struts2 · React · Angular · Flutter · Python |
-| **Leadership** | Java / Flutter / SDET Team Leader · Project Manager (teams of ~5 to ~60) |
-| **Currently exploring** | Agentic AI engineering: harnesses, risk-gated skills, and multi-agent workflows with Claude, Grok and Gemini |
-
-<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
-
-## ✦ The Triune Map
-
-Every domain I work in follows one structure: **Way → Method → Technique**.
-
-| Domain | What it means in practice | Where to look |
-|---|---|---|
-| **Agentic AI Software Engineering & Architecture** | System design, clean architecture, multi-agent orchestration, spec-driven development, observability, production harnesses | [`agent-harness`](https://github.com/nghiatran0222/agent-harness) |
-| **Agentic AI Trading Systems** | Multi-timeframe technical analysis fused with market microstructure; TradingView Pine Script indicators **AETHERION I** and **AETHERION II** | [`aetherion-trading`](https://github.com/nghiatran0222/aetherion-trading) |
-| **Agentic AI Pattern Decoding** | Revealing hidden structure across code, markets and games, including Chinese chess (Xiangqi), a long-time hobby | [`aetherion-xiangqi`](https://github.com/nghiatran0222/aetherion-xiangqi) |
+I'm **Nghia**, a Java-focused software engineer building enterprise web, backend and cross-platform products since 2013.
 
 <div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
 
@@ -167,7 +140,7 @@ Repositories from my own account (the rest of my list is forks I follow and lear
 <div align="center">
 
 <a href="https://www.linkedin.com/in/nghia-tran-812404115/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:nathan.tran0222@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-e8b84a?style=for-the-badge&logo=gmail&logoColor=0b1020" alt="Email"/></a>
+<a href="mailto:nghia.tran20230222@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-e8b84a?style=for-the-badge&logo=gmail&logoColor=0b1020" alt="Email"/></a>
 
 *Way → Method → Technique. Let's build something that holds.*
 
