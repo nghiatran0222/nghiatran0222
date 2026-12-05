@@ -6,7 +6,7 @@
 <radialGradient id="glow" cx="0.8125" cy="0.49" r="0.45"><stop offset="0" stop-color="#2dd4bf" stop-opacity="0.28"/><stop offset="0.5" stop-color="#2dd4bf" stop-opacity="0.06"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
 <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f6d98a"/><stop offset="0.5" stop-color="#e8b84a"/><stop offset="1" stop-color="#b8862a"/></linearGradient>
 <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e8b84a" stop-opacity="0"/><stop offset="0.3" stop-color="#e8b84a"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></linearGradient>
-<clipPath id="reveal"><rect x="70" y="236" width="0" height="40"><animate attributeName="width" from="0" to="760" dur="2.4s" begin="0.6s" fill="freeze" calcMode="spline" keySplines=".3 0 .2 1" keyTimes="0;1"/></rect></clipPath>
+<clipPath id="reveal"><rect x="70" y="208" width="0" height="40"><animate attributeName="width" from="0" to="420" dur="2.4s" begin="0.6s" fill="freeze" calcMode="spline" keySplines=".3 0 .2 1" keyTimes="0;1"/></rect></clipPath>
 </defs>
 <rect width="1280" height="400" fill="url(#bg)"/>
 <rect width="1280" height="400" fill="url(#glow)"/>
@@ -106,16 +106,15 @@
 </g>
 <!-- Text -->
 <g>
- <text x="72" y="104" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="6" fill="#2dd4bf">THE  TRIUNE  ORACLE  ·  AETHERION</text>
- <text x="68" y="196" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="700" letter-spacing="3" fill="url(#gold)">NGHIA TRAN
+ <text x="68" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="700" letter-spacing="3" fill="url(#gold)">NGHIA TRAN
   <animate attributeName="opacity" from="0" to="1" dur="1.6s" fill="freeze"/></text>
- <rect x="72" y="214" width="560" height="2" fill="url(#fade)"><animate attributeName="width" from="0" to="560" dur="2s" begin="0.3s" fill="freeze"/></rect>
+ <rect x="72" y="186" width="560" height="2" fill="url(#fade)"><animate attributeName="width" from="0" to="560" dur="2s" begin="0.3s" fill="freeze"/></rect>
  <g clip-path="url(#reveal)">
-  <text x="72" y="262" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#e6edf5">Senior Software Engineer  ·  Java &amp; Spring  ·  React  ·  Flutter</text>
+  <text x="72" y="234" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#e6edf5">Senior Software Engineer</text>
  </g>
- <text x="72" y="298" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#9fb3c8" opacity="0">Energy  →  Frequency  →  Vibration
+ <text x="72" y="270" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#9fb3c8" opacity="0">Energy  →  Frequency  →  Vibration
   <animate attributeName="opacity" from="0" to="1" dur="1.4s" begin="2.2s" fill="freeze"/></text>
- <text x="72" y="322" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#6b7f96" opacity="0">WAY  ·  METHOD  ·  TECHNIQUE  ·  DA NANG, VIETNAM
+ <text x="72" y="294" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#6b7f96" opacity="0">WAY  ·  METHOD  ·  TECHNIQUE  ·  DA NANG, VIETNAM
   <animate attributeName="opacity" from="0" to="1" dur="1.4s" begin="2.8s" fill="freeze"/></text>
 </g>
 </svg>
