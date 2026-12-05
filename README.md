@@ -88,8 +88,8 @@ I'm **Nghia**, a software engineer building enterprise web, backend, and cross-p
 
 <div align="center">
 
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=nghiatran0222&show_icons=true&hide_border=false&bg_color=070b16&border_color=1c2a44&title_color=e8b84a&text_color=cfd8e3&icon_color=2dd4bf&ring_color=e8b84a&include_all_commits=true"/>
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nghiatran0222&layout=compact&bg_color=070b16&border_color=1c2a44&title_color=e8b84a&text_color=cfd8e3"/>
+<img height="170" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=nghiatran0222&show_icons=true&hide_border=false&bg_color=070b16&border_color=1c2a44&title_color=e8b84a&text_color=cfd8e3&icon_color=2dd4bf&ring_color=e8b84a&include_all_commits=true"/>
+<img height="170" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nghiatran0222&layout=compact&bg_color=070b16&border_color=1c2a44&title_color=e8b84a&text_color=cfd8e3"/>
 
 <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=nghiatran0222&theme=dark&background=070b16&border=1c2a44&ring=e8b84a&fire=2dd4bf&currStreakLabel=e8b84a&sideLabels=cfd8e3&currStreakNum=ffffff&sideNums=ffffff&dates=9fb3c8"/>
 
