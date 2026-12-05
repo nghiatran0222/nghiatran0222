@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Nghia Tran — Senior Software Engineer · Java & Spring · React · Flutter" width="100%"/>
+<img src="assets/banner.svg" alt="Nghia Tran — Software Engineer" width="100%"/>
 
-**Senior Software Engineer · Technical Leader · Da Nang, Vietnam**
+**Software Engineer Da Nang, Vietnam**
 
 *Enterprise systems that hold together under load, and teams that ship them.*
 
@@ -16,7 +16,7 @@
 
 ## ✦ About
 
-I'm **Nghia**, a Java-focused software engineer building enterprise web, backend and cross-platform products since 2013.
+I'm **Nghia**, a software engineer building enterprise web, backend, and cross-platform products since 2013.
 
 <div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
 
@@ -36,50 +36,12 @@ I'm **Nghia**, a Java-focused software engineer building enterprise web, backend
 |:-:|---|---|
 | 1 | **Backend foundations** | Java, Spring Framework and Struts2 services; Python and NestJS where the project calls for it |
 | 2 | **Cross-platform front ends** | React and Angular on the web; Flutter and Android on mobile |
-| 3 | **Tests as a harness** | JUnit, Mockito, Cucumber and Serenity; SDET Team Leader on the DFIN finance-system migration |
+| 3 | **Tests as a harness** | JUnit, Mockito, Cucumber and Serenity; SDET |
 | 4 | **Data & integration** | MySQL, MongoDB, SQLite, Firebase; RabbitMQ and REST integration work |
 | 5 | **Containers & delivery** | Docker, Kubernetes, Git (GitHub/GitLab), SVN; Jira, Asana, ClickUp and Trello for flow |
-| 6 | **Leading teams** | Java Team Leader, Flutter Team Leader, SDET Team Leader, Project Manager across enterprise and mobile projects |
+| 6 | **Leading teams** | Team Leader, Project Manager |
 
 <img src="assets/vibration.svg" alt="Vibration: practical application, 9 applications" width="100%"/>
-
-> *The living execution: nine systems where the principles were applied.*
-
-| # | Application | What it is | Role · Tech |
-|:-:|---|---|---|
-| 1 | **MapClup** | Loyalty program platform rewarding shopping at international brands | Java Team Leader · Java, Python, Angular |
-| 2 | **Ebrevia** | Web app for lawyers, paralegals and accountants, with contract-management workflows | Java Team Leader · Java, Python, Angular |
-| 3 | **Seller Invoices** | Trade-finance system | Front-End Developer · React, Python |
-| 4 | **DFIN Finance System** | Finance-system migration with automation testing | SDET Team Leader · React, .NET, Serenity |
-| 5 | **Order Tracking** | Cross-platform order and tracking app using Google Maps | Project Manager · Flutter, NestJS |
-| 6 | **Port EDI** (Hitachi Hisol) | Payment system for ship exports at a port in Myanmar; team of ~40 | Java Team Leader · Java, Struts2 |
-| 7 | **PPHontai** (Yamato) | Courier system: transportation, goods, paperwork and member services; team of ~60 | Project Manager & Android Team Leader · Android |
-| 8 | **PhotoPT** | Android photo-management app that identifies blurry and similar photos; team of ~5 | Android Developer · Android |
-| 9 | **Vivo** | Android magazine app with travel information and local recommendations; team of ~5 | Android Developer · Android |
-
-<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
-
-## ✦ Experience Timeline
-
-| Period | Where | Role | Highlights |
-|---|---|---|---|
-| **May 2017 – Present** | **AgilityIO Vietnam** · Da Nang | Software Engineer | Enterprise web and mobile across Java, Python, Angular, React and Flutter. Java Team Leader on MapClup and Ebrevia; also Flutter Team Leader, Project Manager and SDET Team Leader on separate projects. |
-| **Nov 2015 – May 2017** | **FPT Software Da Nang** | Java Developer | Java Team Leader on Port EDI (Hitachi Hisol, ~40 people); Project Manager and Android Team Leader on PPHontai (Yamato, ~60 people). |
-| **Aug 2013 – Nov 2015** | **AsianTech Co., Ltd.** · Da Nang | Android Developer | Shipped the Android apps PhotoPT and Vivo in teams of ~5. |
-| **Aug 2008 – Dec 2013** | **Da Nang University of Technology** | Information Technology | Bachelor's-level education. |
-
-<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
-
-## ✦ Pinned Work
-
-Repositories from my own account (the rest of my list is forks I follow and learn from).
-
-| Repository | Focus |
-|---|---|
-| [**agent-harness**](https://github.com/nghiatran0222/agent-harness) | Risk-gated `/skills` for Claude Code: 14 invocable skills that carry a change from brainstorm to ship. |
-| [**aetherion-trading**](https://github.com/nghiatran0222/aetherion-trading) | Home of the AETHERION trading lens (TradingView Pine Script: AETHERION I and II). |
-| [**aetherion-xiangqi**](https://github.com/nghiatran0222/aetherion-xiangqi) | Chinese chess (Xiangqi) meets AETHERION pattern thinking. |
-| [**jh-sharetribe-flutter**](https://github.com/nghiatran0222/jh-sharetribe-flutter) | Flutter project; see the repo for details. |
 
 ## ✦ Tech Stack
 
