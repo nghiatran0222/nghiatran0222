@@ -114,7 +114,9 @@
  </g>
  <text x="72" y="270" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#9fb3c8" opacity="0">Energy  →  Frequency  →  Vibration
   <animate attributeName="opacity" from="0" to="1" dur="1.4s" begin="2.2s" fill="freeze"/></text>
- <text x="72" y="294" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#6b7f96" opacity="0">WAY  ·  METHOD  ·  TECHNIQUE  ·  DA NANG, VIETNAM
+ <text x="72" y="294" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#6b7f96" opacity="0">WAY  ·  METHOD  ·  TECHNIQUE
+  <animate attributeName="opacity" from="0" to="1" dur="1.4s" begin="2.8s" fill="freeze"/></text>
+ <text x="72" y="313" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#6b7f96" opacity="0">DA NANG, VIETNAM
   <animate attributeName="opacity" from="0" to="1" dur="1.4s" begin="2.8s" fill="freeze"/></text>
 </g>
 </svg>
