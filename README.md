@@ -43,6 +43,22 @@ I'm **Nghia**, a software engineer building enterprise web, backend, and cross-p
 
 <img src="assets/vibration.svg" alt="Vibration: practical application, 9 applications" width="100%"/>
 
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
+
+## ✦ Timeline
+
+Newest first · <img src="https://img.shields.io/badge/Full--time-2dd4bf?style=flat-square&logoColor=0b1020" alt="Full-time"/> <img src="https://img.shields.io/badge/Freelance-e8b84a?style=flat-square&logoColor=0b1020" alt="Freelance"/> <img src="https://img.shields.io/badge/Enterprise-7dd3fc?style=flat-square&logoColor=0b1020" alt="Enterprise"/>
+
+| Period | Role · Organization | Highlights |
+|:---|:---|:---|
+| **Feb 2024 – Present** | **Software Engineer** · Freelancer · Full-time | **Projects** (own public repositories):<ul><li><a href="https://github.com/nghiatran0222/agent-harness"><strong>agent-harness</strong></a> — Risk-gated <code>/skills</code> for Claude Code: 14 invocable skills carry a change from brainstorm → ship.</li><li><a href="https://github.com/nghiatran0222/aetherion-trading"><strong>aetherion-trading</strong></a> — Public AETHERION trading repository (README contains the project title).</li><li><a href="https://aetherion-chart.pages.dev/"><strong>Aetherion Finance</strong></a> — Public charting site for AETHERION Finance.</li><li><a href="https://github.com/nghiatran0222/jh-sharetribe-flutter"><strong>jh-sharetribe-flutter</strong></a> — Flutter repository (project name in README).</li><li><a href="https://github.com/nghiatran0222/lbc"><strong>lbc</strong></a> — NT - LBC.</li><li><a href="https://github.com/nghiatran0222/vecci"><strong>vecci</strong></a> — Next.js app with Prisma and PostgreSQL (Metronic/ReUI-based UI per README prerequisites).</li><li><a href="https://github.com/nghiatran0222/vecci-revamp"><strong>vecci-revamp</strong></a> — Facit React admin dashboard template on Vite.</li><li><a href="https://github.com/nghiatran0222/zeus-gym-dashboard"><strong>zeus-gym-dashboard</strong></a> — Themeable gym admin dashboard (React 19, TypeScript, Vite, Material UI).</li></ul> |
+| **May 2017 – Oct 2023** | **Software Developer** · AgilityIO · Full-time · Da Nang, Vietnam | <ul><li><strong>MapClup</strong> — Loyalty program platform; Java Team Leader; Java, Python, Angular.</li><li><strong>Ebrevia</strong> — Contract-management web app for lawyers, paralegals, and accountants; Java Team Leader; Java, Python, Angular.</li><li><strong>Seller Invoices</strong> — Trade finance; Front-End Developer; React, Python.</li><li><strong>DFIN Finance System</strong> — Finance-system migration with automation testing; SDET Team Leader; React, .NET, Serenity.</li><li><strong>Order Tracking</strong> — Cross-platform order tracking with Google Maps; Project Manager; Flutter, NestJS.</li></ul> |
+| **Nov 2015 – May 2017** | **Java Developer** · FPT Software Danang | <ul><li><strong>Port EDI</strong> (Hitachi Hisol) — Ship-export payment system for a port in Myanmar; Java Team Leader; Java, Struts2; team ~40.</li><li><strong>PPHontai</strong> (Yamato) — Courier system; Project Manager and Android Team Leader; team ~60.</li></ul> |
+| **Aug 2013 – Nov 2015** | **Android Developer** · AsianTech Co., Ltd. | <ul><li><strong>PhotoPT</strong> — Android photo management; detects blurry and similar photos.</li><li><strong>Vivo</strong> — Android travel magazine app.</li></ul> |
+| **Aug 2008 – Dec 2013** | **Education** · Da Nang University of Technology | Information Technology (bachelor's-level). |
+
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
+
 ## ✦ Tech Stack
 
 <p>
